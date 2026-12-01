@@ -1,0 +1,1 @@
+# loT-ve-Sens-r-Destekli-Ak-ll-At-k-Ayr-t-rma-ve-p-Kutusu-Sistemi
