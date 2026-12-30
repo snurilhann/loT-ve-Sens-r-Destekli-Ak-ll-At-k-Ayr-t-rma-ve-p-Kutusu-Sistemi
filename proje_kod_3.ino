@@ -1,6 +1,6 @@
 #include <Servo.h>
 
-// --- Pin bağlantıları (kendi devrene göre değiştirebilirsin) ---
+// --- Pin bağlantılarıff (kendi devrene göre değiştirebilirsin) ---
 const int TRIG_PIN  = 5;    // HC-SR04 Trig
 const int ECHO_PIN  = 6;    // HC-SR04 Echo
 const int SU_PIN    = A0;   // Su seviyesi sensörü (S ucu)
